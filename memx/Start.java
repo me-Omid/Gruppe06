@@ -1,9 +1,9 @@
-
+package memx;
 import java.awt.*;
 import javax.swing.*;
 
 public class Start {
-    public static void main(String[] args) {
+    public Start(){
 
         int amount_nums = 3;
         JFrame window = new JFrame("Startseite");
@@ -45,7 +45,7 @@ public class Start {
         window.dispose();});
 
         JButton info = new JButton("Beschreibung");
-        info.setBackground(Color.WHITE);a
+        info.setBackground(Color.WHITE);
         info.setAlignmentX(Component.CENTER_ALIGNMENT);
         info.setPreferredSize(buttDimension);
         info.setFocusPainted(false);

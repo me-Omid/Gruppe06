@@ -1,3 +1,4 @@
+package memx;
 import java.awt.*;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -44,7 +45,6 @@ public class Game {
         // zum Vergleichen mit den angeclickten zahlen
         for(int n = 1; n <= amount; n++){
             sortednumbers[n - 1] = n;
-            System.out.println(n);
         }
 
         // Zähler für zahlen die platziert wurden auf GUI
@@ -66,7 +66,6 @@ public class Game {
         for(int i = 1; i <= 36; i++){
             int rand = r.nextInt(countrandom);
             int index = setnumberscounter;
-            System.out.println(rand);
             if(rand == 1 || rand == 2){
                 gamebox.add(new JPanel(){{setBackground(null);}});
             }else if(setnumberscounter < amount){
@@ -85,7 +84,6 @@ public class Game {
                             window.dispose();
                         }
                         else if(sortednumbers[clickedindex] == numbers.get(index)){
-                            System.out.println(clickedindex);
                             clickedindex++;
                         }
                         else{
