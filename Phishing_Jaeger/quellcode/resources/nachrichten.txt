@@ -1,0 +1,30 @@
+Klassenlehrerin Frau Sommer;Hausaufgaben;Bitte bringt morgen euer Matheheft mit.;ECHT;Bekannte Lehrerin, normale Schulaufgabe, keine persönlichen Daten.;LEICHT
+Unbekannt;Du hast gewonnen!;Du hast ein neues Handy gewonnen! Öffne [Übungslink].;BETRUG;Unbekannter Absender, unerwarteter Gewinn, verdächtiger Link.;LEICHT
+Mama;Abholung;Ich hole dich heute um 15 Uhr von der Schule ab.;ECHT;Bekannte Absenderin, normale Nachricht, keine sensiblen Daten.;LEICHT
+Super Gewinn Club;Gratis Geld;Du bekommst 500 Euro geschenkt! Antworte sofort.;BETRUG;Unerwartetes Geschenk, unbekannter Absender, Zeitdruck.;LEICHT
+Sportverein;Training;Das Fußballtraining beginnt morgen um 16 Uhr.;ECHT;Bekannter Verein, erwartete Information, keine Datenabfrage.;LEICHT
+Unbekannter Spieler;Gratis Spielmünzen;Schicke dein Passwort und erhalte kostenlose Spielmünzen.;BETRUG;Passwortabfrage, unbekannter Spieler, unrealistisches Geschenk.;LEICHT
+Stadtbibliothek;Öffnungszeiten;Die Bibliothek schließt heute um 17 Uhr.;ECHT;Normale Information, nachvollziehbarer Absender, keine Aufforderung.;LEICHT
+Mega Preis Team;Letzte Chance;Du musst innerhalb von zwei Minuten deinen Preis abholen.;BETRUG;Künstlicher Zeitdruck, unerwarteter Gewinn, unbekannter Absender.;LEICHT
+Papa;Einkauf;Wir gehen nach der Schule gemeinsam einkaufen.;ECHT;Bekannter Absender, alltäglicher Inhalt, keine Datenabfrage.;LEICHT
+Unbekannter Kontakt;Geheimes Geschenk;Du bekommst ein Geschenk. Erzähle deinen Eltern nichts davon.;BETRUG;Unbekannter Kontakt, unerwartetes Geschenk, Aufforderung zur Geheimhaltung.;LEICHT
+Schulsekretariat;Unterrichtsausfall;Der Unterricht in der dritten Stunde fällt morgen aus.;ECHT;Plausible Schulnachricht, erwartbarer Absender, keine sensiblen Daten.;MITTEL
+Gewinnzentrale;Dein Preis wartet;Für ein Gewinnspiel wird plötzlich deine Adresse verlangt.;BETRUG;Unerwartete Datenabfrage, unbekanntes Gewinnspiel, fehlender nachvollziehbarer Anlass.;MITTEL
+Paketdienst;Lieferproblem;Für ein Paket wird überraschend eine zusätzliche Gebühr verlangt.;BETRUG;Unerwartete Zahlungsaufforderung, unbestellte Lieferung, unklarer Absender.;MITTEL
+Musikschule;Terminänderung;Deine vereinbarte Klavierstunde findet am Donnerstag statt.;ECHT;Bekannte Einrichtung, nachvollziehbarer Termin, keine Zahlungsaufforderung.;MITTEL
+Spiele Support;Konto gesperrt;Dein Spielkonto wird angeblich gelöscht, wenn du dein Passwort nicht bestätigst.;BETRUG;Drohung mit Kontoverlust, Passwortabfrage, Zeitdruck.;MITTEL
+Stadtbibliothek;Rückgabe;Dein ausgeliehenes Buch muss bis Freitag zurückgegeben werden.;ECHT;Erwartete Erinnerung, nachvollziehbarer Grund, keine vertraulichen Daten.;MITTEL
+Schulportal Team;Kontodaten prüfen;Wegen einer angeblichen Störung wird dein Passwort per Nachricht verlangt.;BETRUG;Ungewöhnliche Passwortabfrage, unbestätigte Störung, unklarer Absender.;MITTEL
+Sportverein;Mitgliedertreffen;Das angekündigte Mitgliedertreffen findet am Samstag statt.;ECHT;Bekannte Veranstaltung, normaler Informationsinhalt, keine Datenabfrage.;MITTEL
+Klassenlehrer;Ausflug;Bitte bring morgen deine bereits ausgefüllte Einverständniserklärung mit.;ECHT;Bekannter Lehrer, erwarteter Ausflug, keine Online-Datenabfrage.;MITTEL
+Unbekannter Anbieter;Kostenloser Test;Für ein kostenloses Spiel werden plötzlich Zahlungsdaten verlangt.;BETRUG;Widersprüchliches Angebot, unnötige Zahlungsdaten, unbekannter Anbieter.;MITTEL
+Schulportal Sonnenweg;Wartungsarbeiten;Das Schulportal ist am Sonntag nicht verfügbar. Melde dich danach wie gewohnt an.;ECHT;Plausible Wartungsinformation, gewohnter Anmeldeweg, keine Passwortabfrage.;SCHWER
+Schulportal Sonnnenweg;Kontoprüfung;Nach angeblichen Wartungsarbeiten sollen Zugangsdaten über [Übungslink] bestätigt werden.;BETRUG;Abweichender Absendername, ungewöhnlicher Anmeldeweg, Datenabfrage.;SCHWER
+Spieleplattform;Sicherheitshinweis;Falls du ungewöhnliche Anmeldungen bemerkst, prüfe dein Konto direkt in der gewohnten App.;ECHT;Gewohnter Zugangsweg, sinnvoller Sicherheitshinweis, keine direkten Datenanforderungen.;SCHWER
+Angeblicher Freund;Neue Handynummer;Ein Kontakt mit unbekannter Nummer behauptet, dein Freund zu sein, und bittet um Geld.;BETRUG;Unbestätigte Identität, unbekannte Nummer, ungewöhnliche Geldforderung.;SCHWER
+Schulverwaltung;Anmeldung zum Ausflug;Die Anmeldung erfolgt morgen persönlich im Sekretariat wie im Unterricht besprochen.;ECHT;Vorher angekündigter Vorgang, bekannter Anmeldeweg, keine unerwartete Datenabfrage.;SCHWER
+Lernplattform Service;Sicherheitsprüfung;Ein angeblicher Mitarbeiter verlangt einen persönlichen Bestätigungscode.;BETRUG;Vertraulicher Sicherheitscode, unbestätigter Mitarbeiter, ungewöhnliche Aufforderung.;SCHWER
+Paketdienst;Sendungsstatus;Dein erwartetes Paket wurde zugestellt. Den Status findest du im bekannten Kundenkonto.;ECHT;Erwartete Lieferung, gewohnter Zugangsweg, keine zusätzliche Gebühr.;SCHWER
+Vereinsservice;Änderung der Bankdaten;Ein unbekannter Kontakt meldet ohne vorherige Ankündigung neue Zahlungsdaten für den Vereinsbeitrag.;BETRUG;Unerwartete Änderung, unbestätigter Absender, finanzielle Aufforderung.;SCHWER
+Spiele Support;Deine Anfrage;Deine selbst gestellte Supportanfrage wurde bearbeitet. Die Antwort findest du in der App.;ECHT;Selbst gestellte Anfrage, gewohnter Kommunikationsweg, keine sensiblen Daten.;SCHWER
+Schulkonto Verwaltung;Schutzmaßnahme;Ein angeblicher Sicherheitsdienst fordert die Weitergabe eines einmaligen Anmeldecodes.;BETRUG;Vertraulicher Einmalcode, unbestätigter Sicherheitsdienst, ungewöhnliche Datenabfrage.;SCHWER

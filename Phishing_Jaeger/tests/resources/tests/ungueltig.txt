@@ -1,0 +1,10 @@
+Schule;Gültige Nachricht;Die Prüfung beginnt morgen.;ECHT;Bekannter Absender;LEICHT
+Bank;Zu wenige Felder;Bitte antworten.;BETRUG;LEICHT
+Bank;Zu viele Felder;Bitte antworten.;BETRUG;Unbekannter Absender;LEICHT;Extra
+;Leerer Absender;Bitte antworten.;BETRUG;Absender fehlt;LEICHT
+Bank;;Bitte antworten.;BETRUG;Betreff fehlt;LEICHT
+Bank;Leerer Inhalt;;BETRUG;Inhalt fehlt;LEICHT
+Bank;Leere Erklärung;Bitte antworten.;BETRUG;;LEICHT
+Bank;Ungültige Antwort;Bitte antworten.;FALSCH;Unbekannter Absender;LEICHT
+Bank;Ungültige Stufe;Bitte antworten.;BETRUG;Unbekannter Absender;EXTREM
+Bibliothek;Bücher zurückgeben;Grüße aus der Bücherei.;ECHT;Bekannter Absender;MITTEL

@@ -1,0 +1,9 @@
+Schule;Nachricht 1;Der Unterricht beginnt um acht Uhr.;ECHT;Bekannter Absender;LEICHT
+Bibliothek;Nachricht 2;Bitte bring dein Buch zurück.;ECHT;Bekannter Absender;LEICHT
+Sportverein;Nachricht 3;Das Training beginnt morgen.;ECHT;Bekannter Absender;LEICHT
+Musikschule;Nachricht 4;Der Unterricht fällt heute aus.;ECHT;Bekannter Absender;LEICHT
+Schule;Nachricht 5;Die Klassenfahrt findet morgen statt.;ECHT;Bekannter Absender;LEICHT
+Bibliothek;Nachricht 6;Dein Buch ist verfügbar.;ECHT;Bekannter Absender;LEICHT
+Sportverein;Nachricht 7;Das Fußballspiel beginnt um zwölf Uhr.;ECHT;Bekannter Absender;LEICHT
+Musikschule;Nachricht 8;Bitte bring deine Gitarre mit.;ECHT;Bekannter Absender;LEICHT
+Schule;Nachricht 9;Die Prüfung wurde verschoben.;ECHT;Bekannter Absender;LEICHT
