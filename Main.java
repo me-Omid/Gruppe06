@@ -25,11 +25,20 @@ public class Main {
         memx.addActionListener(e -> {
             new Start();
         });
-        menuPanel.add(memx);
 
+         menuPanel.add(memx);
+         // Mohamed
+        JButton phishing = new JButton("Phishing-Jäger");
+        phishing.setFont(new Font("Arial", Font.BOLD, 18));
+
+        phishing.addActionListener(e -> {
+            app.Main.main(new String[0]);
+        });
+        menuPanel.add(phishing);
 
         // Siele hier Eintragen
-        /* 
+        /*
+         
         // name
         JButton memx = new JButton("MemX");
         memx.setFont(new Font("Arial", Font.BOLD, 18));
