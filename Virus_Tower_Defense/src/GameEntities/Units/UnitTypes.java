@@ -10,7 +10,7 @@ public class UnitTypes {
             case ANTI_VIRUS:
                 return 80;
             case DEFENDER:
-                return 180;
+                return 150;
             case CANNON:
                 return 300;
         }
