@@ -12,6 +12,7 @@ import main.GameState;
 public class MainMenu {
     private JButton start;
     private JLabel title;
+    private JLabel credits;
     private Game game;
     private boolean isSceneNotSet = true;
 
@@ -27,6 +28,8 @@ public class MainMenu {
                     isSceneNotSet = true;
         });
         start.setFocusable(false);
+        credits = new JLabel("SoundEffekte von DASK: dagurasusk.itch.io/retrosounds");
+        credits.setBounds(0,680,500,50);
     }
 
     public void render() {
@@ -37,6 +40,7 @@ public class MainMenu {
             start.setBounds(255, 300, 130, 50);
             screen.add(start);
             screen.add(title);
+            screen.add(credits);
             isSceneNotSet = false;
         }
     }
